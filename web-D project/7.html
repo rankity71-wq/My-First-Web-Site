@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Registration Form</title>
+  <link rel="icon" type="image/png" href="https://img.magnific.com/premium-vector/dynamic-cricket-logo-illustration-sports-team-tournament-branding_763832-1272.jpg?semt=ais_hybrid&w=740&q=80">  
+  <link rel="stylesheet" href="7.css">
+</head>
+<body>
+    <!-- सबसे ऊपर बाएं से दाएं लंबी क्रिकेट फोटो -->
+    <div class="top-cricket-photo">
+        <img src="cricket.png" alt="Cricket Banner">
+    </div>
+
+  <!-- इसके नीचे ONLINE REGISTRATION वाली पट्टी -->
+  <div class="ground-banner">
+    <h1>ONLINE REGISTRATION</h1>
+  </div>
+
+
+  <!-- मुख्य फॉर्म कंटेनर -->
+  <div class="container">
+    <h2 class="main-heading">Online Registration Form</h2>
+
+    <form id="registrationForm">
+      <!-- टॉप रो: कैटेगरी और डेट ऑफ एप्लीकेशन -->
+      <div class="grid-2">
+        <div class="form-group">
+          <label>Registration for Category:</label>
+          <select id="category" required>
+            <option value="">Select Category</option>
+            <option value="Under 12">Under 12</option>
+            <option value="Under 14">Under 14</option>
+            <option value="Under 17">Under 17</option>
+            <option value="Under 19">Under 19</option>
+            <option value="Under 23">Under 23</option>
+            <option value="Under 25">Under 25</option>
+            <option value="Open">Open</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Date of Application:</label>
+          <input type="date" id="appDate" readonly class="readonly-input">
+        </div>
+      </div>
+
+      <!-- सेक्शन 1: Personal Details -->
+      <h3 class="section-title">Personal Details</h3>
+
+      <div class="grid-3">
+        <div class="form-group">
+          <label>Player Name:</label>
+          <input type="text" id="playerName" placeholder="Enter Player's Name" required>
+        </div>
+        <div class="form-group">
+          <label>Father's Name:</label>
+          <input type="text" placeholder="Enter Player's Father Name" required>
+        </div>
+        <div class="form-group">
+          <label>Mother's Name:</label>
+          <input type="text" placeholder="Enter Player's Mother Name" required>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="form-group">
+          <label>Date Of Birth:</label>
+          <input type="date" id="dob" required>
+        </div>
+        <div class="form-group">
+          <label>Gender:</label>
+          <select required>
+            <option value="">Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="form-group">
+          <label>Weight.:</label>
+          <input type="text" placeholder="Enter Weight In Kgs">
+        </div>
+        <div class="form-group">
+          <label>Height:</label>
+          <input type="text" placeholder="Enter Height In Inches">
+        </div>
+        <div class="form-group">
+          <label>T-Shirt Size:</label>
+          <div class="radio-group">
+            <label><input type="radio" name="tshirt" value="Small"> Small</label>
+            <label><input type="radio" name="tshirt" value="Medium"> Medium</label>
+            <label><input type="radio" name="tshirt" value="Large"> Large</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- सेक्शन 2: Contact Details -->
+      <h3 class="section-title">Contact Details</h3>
+
+      <div class="grid-2">
+        <div class="form-group">
+          <label>Mobile No.:</label>
+          <input type="tel" placeholder="Enter Mobile Number" required>
+        </div>
+        <div class="form-group">
+          <label>Email Id:</label>
+          <input type="email" placeholder="Enter Email" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Residential Address:</label>
+        <input type="text" placeholder="Enter Residential Address" required>
+      </div>
+
+      <div class="grid-3">
+        <div class="form-group">
+          <label>District:</label>
+          <input type="text" placeholder="Enter District" required>
+        </div>
+        <div class="form-group">
+          <label>State:</label>
+          <select required>
+            <option value="">Select State</option>
+            <option value="Andhra Pradesh">Andhra Pradesh</option>
+            <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+            <option value="Assam">Assam</option>
+            <option value="Bihar">Bihar</option>
+            <option value="Chhattisgarh">Chhattisgarh</option>
+            <option value="Delhi">Delhi</option>
+            <option value="Goa">Goa</option>
+            <option value="Gujarat">Gujarat</option>
+            <option value="Haryana">Haryana</option>
+            <option value="Himachal Pradesh">Himachal Pradesh</option>
+            <option value="Jharkhand">Jharkhand</option>
+            <option value="Karnataka">Karnataka</option>
+            <option value="Kerala">Kerala</option>
+            <option value="Madhya Pradesh">Madhya Pradesh</option>
+            <option value="Maharashtra">Maharashtra</option>
+            <option value="Odisha">Odisha</option>
+            <option value="Punjab">Punjab</option>
+            <option value="Rajasthan">Rajasthan</option>
+            <option value="Tamil Nadu">Tamil Nadu</option>
+            <option value="Telangana">Telangana</option>
+            <option value="Uttar Pradesh">Uttar Pradesh</option>
+            <option value="Uttarakhand">Uttarakhand</option>
+            <option value="West Bengal">West Bengal</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Pin code:</label>
+          <input type="text" placeholder="Enter Pin code" required>
+        </div>
+      </div>
+
+      <!-- सेक्शन 3: About Your Game -->
+      <h3 class="section-title">About Your Game</h3>
+
+      <div class="grid-3">
+        <div class="form-group">
+          <label>Level:</label>
+          <select required>
+            <option value="">Select Level</option>
+            <option value="District Level">District Level</option>
+            <option value="Club Level">Club Level</option>
+            <option value="School Level">School Level</option>
+            <option value="Casual Level">Casual Level</option>
+            <option value="Locality Level">Locality Level</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Bowling Arm:</label>
+          <select>
+            <option value="">Select Bowling Arm</option>
+            <option value="Left Arm">Left Arm</option>
+            <option value="Right Arm">Right Arm</option>
+            <option value="Both">Both</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Bowling Pace:</label>
+          <select>
+            <option value="">Select Bowling Pace</option>
+            <option value="Fast">Fast</option>
+            <option value="Med Pace">Med Pace</option>
+            <option value="Off Spinner">Off Spinner</option>
+            <option value="Leg Spinner">Leg Spinner</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="form-group">
+          <label>First Preference:</label>
+          <div class="radio-group">
+            <label><input type="radio" name="preference" value="Batting"> Batting</label>
+            <label><input type="radio" name="preference" value="Bowling"> Bowling</label>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Team Captain Experience:</label>
+          <div class="radio-group">
+            <label><input type="radio" name="captain" value="Yes"> Yes</label>
+            <label><input type="radio" name="captain" value="No"> No</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="form-group">
+          <label>Wicket Keeper:</label>
+          <select>
+            <option value="">Select Option</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Cricket Academy Name:</label>
+          <input type="text" placeholder="Enter Cricket Academy Name">
+        </div>
+        <div class="form-group">
+          <label>Batting:</label>
+          <select>
+            <option value="">Select Option</option>
+            <option value="Left Hand">Left Hand</option>
+            <option value="Right Hand">Right Hand</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="submit-wrapper">
+        <button type="submit" class="btn-submit">Submit</button>
+      </div>
+    </form>
+
+    <!-- सेक्शन 4: Benefits -->
+    <div class="info-section">
+      <h4>Benefits</h4>
+      <ul>
+        <li>You gain <strong>"CRICKET STATION"</strong> lifetime CPP membership by availing this registration facility at just <strong>Rs. 299/</strong></li>
+        <li>FREE trial by <strong>"CRICKET VIDEO"</strong> if your cricket trial is found to exceed a pre-defined threshold, you stand a chance to avail free international quality cricket training by CPP. <span class="red-text">Note: Venue Trial Fee Rs.800/ for Cricket Station Member only, Direct Trial Fee Rs.1500/ only. NON REFUNDABLE</span></li>
+      </ul>
+
+      <p class="centers-list">
+        CPP CENTERS: MUMBAI, DELHI GURUGRAM, BHADOHI, MURADABAD, JAIPUR, BANGALORE, PUNE, BIHAR, SONBHADRA, UDAIPUR, UTTAR PRADESH CRICKET, VILLAGE CRICKET ACADEMY
+      </p>
+
+      <ul>
+        <li>You get opportunity to get cricket guidance and training from expert coaches.</li>
+        <li>You stand a chance to play for the CPP TOP cricket team.</li>
+        <li>You also stand a chance to represent CPP and play tournaments on a discounted basis. You are provided logistical support, no matter which state of India you are travelling to play for CPP.</li>
+        <li>You get 10% discount on coaching fee on availing coaching in any of the CPP centers in India.</li>
+        <li>You get 10% discount on all CPP team you choose to be a part of. You also get 15% discount on all cricket equipment you purchase from CPP. Please note that there are limits to the quantities of equipment that you can purchase.</li>
+        <li>CPP merchandise such as caps and/or T-shirts will be distributed every year, only for selected players.</li>
+        <li>Meritorious players stand chance to get selected for foreign tours of CPP.</li>
+        <li>Note: <strong>Only For Boys</strong></li>
+      </ul>
+    </div>
+
+    <!-- सेक्शन 5: Terms & Conditions -->
+    <div class="info-section">
+      <h4>Terms & Conditions</h4>
+      <ul>
+        <li><strong>Player can register for only one category : U 10, U 12, U 14, U 16, U 19, U 23, U 25 or Open. <span class="red-text">Only for Boys</span></strong></li>
+        <li>Participant will have to take care of his all valuable things, organizer will not be responsible for loss or damage of any property, or any physical injury to any participant during the entire event. However, best efforts will be made to provide first aid services at the venue.</li>
+        <li>Participant will have to come in his white cricket uniform and bring his own sports kit.</li>
+        <li>Selector's decision will be final, and no correspondence or dispute will be entertained. The organizer reserves the right to admission at the venue. Precautionary measures have been taken for certain incidents. However, the organizers are not responsible for any weather conditions.</li>
+        <li>Venue and dates are subject to change.</li>
+        <li>Selection of candidates will be informed through either telecommunications/newspapers/email or short-listed printout at the venue itself.</li>
+        <li>Any cricketer furnishing false particulars shall be debarred.</li>
+        <li>For further inquiry and doorstep registration facility, please call our helpline numbers - <strong>+91 9321941094 / +91 9839151177 / +91 9339151188 / +91 7388078444 / +91 7388074444</strong></li>
+        <li>All disputes are subject to the jurisdiction of the courts of Mumbai only.</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="7.js"></script>
+</body>
+</html>

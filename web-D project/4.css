@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0b7a75;
+    color: #ffffff;
+    overflow-y: auto;
+}
+
+/* ऊपर से थोड़ा स्क्रॉल और नीचे कॉलम के बाद 2-3 उंगली गैप */
+.stats-page {
+    max-width: 1380px;
+    margin: 0 auto;
+    padding: 72px 32px 95px 32px;
+    box-sizing: border-box;
+}
+
+.stats-header {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.stats-header h1 {
+    margin: 0 0 10px 0;
+    font-size: 38px;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+/* Filter वाली लाइन: सेकंड लाइन में संतुलित और थोड़ी मोटी */
+.stats-header p {
+    margin: 0 auto;
+    max-width: 680px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #eafaf9;
+}
+
+/* 3x3 ग्रिड: खुला-खुला और चौड़ा */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+
+/* हर बॉक्स: चौड़ा, लंबा और खुला-खुला */
+.stat-box {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    padding: 28px 28px;
+    min-height: 175px;
+    box-sizing: border-box;
+}
+
+.stat-box h3 {
+    margin: 0 0 10px 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* बॉक्स के अंदर की लाइनें: मोटी और साफ़ */
+.stat-box p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.55;
+    color: #f2fbfa;
+}

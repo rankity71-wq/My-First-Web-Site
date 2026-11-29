@@ -1,0 +1,172 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+/* हेडर */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 19px 120px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #444444;
+    font-size: 22px;
+    padding: 8px 6px;
+}
+
+.nav-links a:hover {
+    color: #0d7a6b;
+}
+
+#languageSelect {
+    padding: 10px 25px;
+    min-width: 115px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.btn-green {
+    background-color: #0d7a6b;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 24px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* मुख्य सेक्शन */
+.main-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    min-height: calc(100vh - 78px);
+}
+
+/* बायां हिस्सा: ऊपर खाली जगह छोड़ी गई है और कंटेंट नीचे तक सेट किया गया है */
+.left-content {
+    width: 48%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-top: 140px;
+    padding-left: 110px;
+    padding-right: 40px;
+    padding-bottom: 25px;
+}
+
+.small-heading {
+    color: #0d7a6b;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+    margin-bottom: 14px;
+}
+
+/* मोटे-मोटे बड़े अक्षर */
+h1 {
+    font-size: 54px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #222222;
+}
+
+.green-title {
+    color: #0d7a6b;
+}
+
+/* ऊपर वाला पैराग्राफ़ */
+.desc-text {
+    color: #444444;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* दोनों बटन */
+.action-buttons {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.btn-small {
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+/* Google Play बटन: चौड़ाई और लंबाई (ऊँचाई) बढ़ाई गई */
+.btn-dark {
+    background-color: #363636;
+    color: white;
+    border: none;
+    padding: 18px 40px;
+    min-width: 210px;
+    border-radius: 8px;
+    text-align: left;
+    cursor: pointer;
+}
+
+/* Open in browser बटन: चौड़ाई और लंबाई (ऊँचाई) बढ़ाई गई */
+.btn-green-large {
+    background-color: #0d7a6b;
+    color: white;
+    border: none;
+    padding: 18px 50px;
+    min-width: 245px;
+    border-radius: 8px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.btn-dark strong, .btn-green-large strong {
+    font-size: 20px;
+}
+
+/* Free to start वाला टेक्स्ट: ऊपर वाले पैराग्राफ़ जैसा बड़ा और मोटा */
+.note-text {
+    font-size: 17px;
+    font-weight: 600;
+    color: #444444;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* दायां हिस्सा: स्टेडियम फोटो */
+.right-image-box {
+    width: 46%;
+}
+
+.stadium-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}

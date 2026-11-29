@@ -1,0 +1,16 @@
+/* Page 4 का बैकग्राउंड और टेक्स्ट वापस लाने के लिए */
+.merged-page:nth-child(4) {
+    background-color: #0b7a75;
+    color: #ffffff;
+}
+
+.merged-page:nth-child(4) .stat-box {
+    background-color: #138d87;
+    border-color: rgba(255, 255, 255, 0.28);
+}
+
+.merged-page:nth-child(4) h1,
+.merged-page:nth-child(4) h3,
+.merged-page:nth-child(4) p {
+    color: #ffffff;
+}

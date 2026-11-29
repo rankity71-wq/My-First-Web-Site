@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Coach</title>
+    <link rel="stylesheet" href="1.css">
+</head>
+<body>
+
+    <!-- ऊपर का हेडर -->
+    <header class="navbar">
+        <div class="logo-box">
+            <span class="logo-icon">🏏</span>
+            <span class="logo-text">Cricket Coach</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#statistics">Statistics</a>
+            <a href="#pricing">Pricing</a>
+            <select id="languageSelect" onchange="changeLanguage()">
+                <option value="en">English</option>
+                <option value="hi">Hindi</option>
+            </select>
+            <button class="btn-green" onclick="openApp()">Open web app</button>
+        </nav>
+    </header>
+
+    <!-- मुख्य सेक्शन -->
+    <main class="main-section">
+        <!-- बायां हिस्सा -->
+        <div class="left-content">
+            <p class="small-heading">CRICKET SCOUTING FOR COACHES</p>
+            <h1 id="mainTitle">
+                Analyze every ball.<br>
+                <span class="green-title">See what wins matches.</span>
+            </h1>
+            <p class="desc-text" id="mainDesc">
+                Scout live from the boundary or afterwards from the match video.
+                Every ball is linked to its moment in the video, and the statistics
+                show where your team scores and where it loses wickets.
+            </p>
+
+            <div class="action-buttons">
+                <button class="btn-dark" onclick="downloadAlert()">
+                    <span class="btn-small">GET IT ON</span><br>
+                    <strong>Google Play</strong>
+                </button>
+                <button class="btn-green-large" onclick="openApp()">
+                    <span class="btn-small">ON A LAPTOP</span><br>
+                    <strong>Open in browser</strong>
+                </button>
+            </div>
+
+            <p class="note-text">
+                <strong>Free to start.</strong> Scouting during the match is always free,
+                and your first 3 scouted matches include the full analysis and video scouting.
+            </p>
+        </div>
+
+        <!-- दायां हिस्सा (स्टेडियम वाली फोटो) -->
+        <div class="right-image-box">
+            <img src="stadium.png" alt="Cricket Stadium" class="stadium-img">
+        </div>
+    </main>
+
+    <script src="1.js"></script>
+</body>
+</html>

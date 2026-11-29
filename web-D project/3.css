@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7f9f8;
+    color: #111111;
+    overflow-y: auto;
+}
+
+.features-page {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 36px 24px 60px 24px;
+}
+
+/* ऊपर और नीचे की दो-दो कंटेनर वाली लाइन */
+.row-box {
+    display: flex;
+    gap: 26px;
+    margin-bottom: 32px;
+}
+
+.row-box:last-child {
+    margin-bottom: 0;
+}
+
+/* हर एक कंटेनर: खुला और संतुलित */
+.info-card {
+    flex: 1;
+    background-color: #ffffff;
+    border: 1px solid #d8dedb;
+    border-radius: 12px;
+    padding: 30px 32px;
+    padding-bottom: 130px;
+    box-sizing: border-box;
+}
+
+/* दूसरे कार्ड का हरा बॉर्डर */
+.highlight-card {
+    border: 2px solid #0d7a6b;
+}
+
+/* चारों डिब्बों की हेडिंग */
+.info-card h2 {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 25px;
+    font-weight: 800;
+    color: #111111;
+}
+
+.card-subtitle {
+    margin-top: 0;
+    margin-bottom: 22px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #666666;
+}
+
+.feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* टिक के आगे लिखे पॉइंट्स: साइज बड़ा, लेकिन रंग फीका/हल्का */
+.feature-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    font-size: 16.5px;
+    font-weight: 400;
+    line-height: 1.55;
+    color: #666666;
+    margin-bottom: 13px;
+}
+
+.feature-list li:last-child {
+    margin-bottom: 0;
+}
+
+.feature-list span {
+    color: #16a38a;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+kbd {
+    background-color: #f2f4f3;
+    border: 1px solid #d5dbd8;
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-family: monospace;
+    font-size: 14px;
+    font-weight: 400;
+    color: #555555;
+}

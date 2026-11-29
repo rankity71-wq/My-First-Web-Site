@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cricket Coach</title>
+  <link rel="icon" type="image/png" href="https://img.magnific.com/premium-vector/dynamic-cricket-logo-illustration-sports-team-tournament-branding_763832-1272.jpg?semt=ais_hybrid&w=740&q=80">
+  <link rel="stylesheet" href="1.css">
+  <link rel="stylesheet" href="2.css">
+  <link rel="stylesheet" href="3.css">
+  <link rel="stylesheet" href="4.css">
+  <link rel="stylesheet" href="5.css">
+  <link rel="stylesheet" href="main.css">
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+  </style>
+</head>
+<body>
+  <button onclick="window.location.href='6.html'">Open Web app</button>
+
+  <div id="all-pages"></div>
+
+  <script>
+    const pages = ["1.html", "2.html", "3.html", "4.html", "5.html"];
+    const container = document.getElementById("all-pages");
+    const parser = new DOMParser();
+
+    async function loadAllPages() {
+      for (const file of pages) {
+        const res = await fetch(file);
+        const htmlText = await res.text();
+        const doc = parser.parseFromString(htmlText, "text/html");
+
+        const sectionWrap = document.createElement("div");
+        sectionWrap.className = "merged-page";
+        sectionWrap.innerHTML = doc.body.innerHTML;
+        container.appendChild(sectionWrap);
+      }
+
+      const js = document.createElement("script");
+      js.src = "5.js";
+      document.body.appendChild(js);
+    }
+
+    loadAllPages();
+  </script>
+  <script src="main.js"></script>
+</body>
+</html>
+<!-- ```[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span)
+
+### क्या बदलाव किया गया है?
+* लाइन 13 से `<button onclick="window.location.href='6.html'">Open Web app</button>` को हटाकर `<body>` के अंदर `<div id="all-pages"></div>` के ठीक ऊपर रख दिया गया है[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span)।
+* बाकी आपका `pages` लोड करने वाला और `5.js` जोड़ने वाला सारा कोड बिल्कुल वैसा ही रखा गया है[span_8](start_span)[span_8](end_span)।
+
+पेस्ट करने के बाद **`Ctrl + S`** से फाइल सेव कर लें और ब्राउज़र रीफ्रेश करके **"Open Web app"** बटन दबाकर देखें[span_9](start_span)[span_9](end_span)[span_10](start_span)[span_10](end_span)। क्या अब `6.html` खुल रहा है? -->
